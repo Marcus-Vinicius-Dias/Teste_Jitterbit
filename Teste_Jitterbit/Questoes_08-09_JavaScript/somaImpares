@@ -1,0 +1,41 @@
+function somaImpares(n) {
+ 
+  // Validação para verificar se a entrada é um numero inteiro positivo.
+
+    if (typeof n !== 'number' || n < 1 || !Number.isInteger(n)) {
+
+        console.error("Entrada inválida. O parâmetro deve ser um número inteiro positivo.");
+        return 0; 
+    }
+
+    let soma = 0;
+    
+    // Percorre todos os números de 1 até n.
+
+    for (let i = 1; i <= n; i++) {
+        
+       // valida se o número é ímpar com base no resto da divisão que deve ser diferente de 0.
+
+        if (i % 2 !== 0) {
+            // realiza a adição do número a soma de números ímpares.
+            soma += i;
+        }
+    }
+
+    // Retorna o valor da soma.
+
+    return soma;
+}
+ 
+
+//Teste para a validação do número de entrada 
+
+console.log(` ${somaImpares(-5)}`); 
+
+// Teste com números dentro do parametro
+
+console.log(` ${somaImpares(5)}`); 
+console.log(` ${somaImpares(10)}`); 
+
+
+

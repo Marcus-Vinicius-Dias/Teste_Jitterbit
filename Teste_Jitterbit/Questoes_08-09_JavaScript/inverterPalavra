@@ -1,0 +1,9 @@
+function inverterPalavra(palavra) {
+    // A função Split vai converter a string em caracteres.
+    // A função reverse irá mudar a ordem dos caracteres.
+    // A função join Junta os caracteres e transforma de volta em uma string.
+    return palavra.split('').reverse().join('');
+}
+
+//teste
+console.log(`inverterPalavra("javascript"): ${inverterPalavra("javascript")}`); 
